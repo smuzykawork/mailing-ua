@@ -50,14 +50,15 @@
   ],
   "mode": "now",
   "is_test": false,
-  "status": "queued",
+  "status": "sending",
   "scheduled_at": null,
   "created_at": "2026-12-03T13:58:31.880Z",
   "total_recipients": 4780,
   "sent_count": 0,
   "failed_count": 0,
   "stats": null,
-  "last_error": null
+  "last_error": null,
+  "started_at": "2026-12-03T13:58:47Z"
  },
  {
   "id": "c_mwukicm4tzua",
