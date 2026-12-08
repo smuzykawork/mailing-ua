@@ -57,8 +57,8 @@
   "sent_count": 4780,
   "failed_count": 0,
   "stats": {
-   "delivered": 3867,
-   "opened": 708,
+   "delivered": 3869,
+   "opened": 710,
    "clicked": 28,
    "failed": 159,
    "unsubscribed": 16
@@ -68,7 +68,7 @@
   "esputnik_message_id": 4830124,
   "finished_at": "2026-12-03T13:58:55Z",
   "esputnik_broadcast_id": "4624862",
-  "stats_updated_at": "2026-12-07T23:47:04Z"
+  "stats_updated_at": "2026-12-08T08:43:08Z"
  },
  {
   "id": "c_mwukicm4tzua",
