@@ -47,14 +47,15 @@
   ],
   "mode": "now",
   "is_test": false,
-  "status": "queued",
+  "status": "sending",
   "scheduled_at": null,
   "created_at": "2026-12-29T11:19:26.060Z",
   "total_recipients": 4621,
   "sent_count": 0,
   "failed_count": 0,
   "stats": null,
-  "last_error": null
+  "last_error": null,
+  "started_at": "2026-12-29T11:19:43Z"
  },
  {
   "id": "c_mx7mecw8cb1g",
